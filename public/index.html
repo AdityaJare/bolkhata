@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="hi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#14532d">
+  <title>Bol Khata · बोल खाता</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <div>
+      <h1 id="appName">बोल खाता</h1>
+      <p id="tagline" class="tagline"></p>
+    </div>
+    <label class="lang">
+      <span class="sr">Language</span>
+      <select id="lang" aria-label="Language">
+        <option value="hi">हिन्दी</option>
+        <option value="mr">मराठी</option>
+        <option value="en">English</option>
+      </select>
+    </label>
+  </header>
+
+  <main>
+    <section id="viewHome" class="view">
+      <div class="totals" aria-live="polite">
+        <div class="tot"><span id="lblSales"></span><b id="totSales">₹0</b></div>
+        <div class="tot"><span id="lblExp"></span><b id="totExp">₹0</b></div>
+        <div class="tot profit"><span id="lblProfit"></span><b id="totProfit">₹0</b></div>
+      </div>
+
+      <div class="micwrap">
+        <button id="mic" class="mic" type="button" aria-pressed="false">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 14a3 3 0 0 0 3-3V6a3 3 0 0 0-6 0v5a3 3 0 0 0 3 3zm5-3a5 5 0 0 1-10 0H5a7 7 0 0 0 6 6.92V21h2v-3.08A7 7 0 0 0 19 11h-2z"/></svg>
+        </button>
+        <p id="micLabel" class="miclabel"></p>
+        <p id="heard" class="heard" aria-live="polite"></p>
+      </div>
+
+      <div id="notice" class="notice" role="status" hidden></div>
+
+      <article id="card" class="card" aria-live="assertive" hidden>
+        <div id="cardTag" class="tag"></div>
+        <p id="cardText" class="cardtext"></p>
+        <div id="choices" class="choices"></div>
+        <button id="undoBtn" class="ghost" type="button"></button>
+      </article>
+
+      <form id="typed" class="typed" autocomplete="off">
+        <input id="typedInput" type="text" inputmode="text" enterkeyhint="send" aria-label="Command">
+        <button id="typedSend" type="submit"></button>
+      </form>
+
+      <h2 id="tryTitle" class="h2"></h2>
+      <div id="chips" class="chips"></div>
+
+      <h2 id="recentTitle" class="h2"></h2>
+      <ul id="recent" class="list"></ul>
+    </section>
+
+    <section id="viewCustomers" class="view" hidden>
+      <h2 id="custTitle" class="h2"></h2>
+      <ul id="custList" class="list big"></ul>
+      <div id="custDetail" hidden>
+        <button id="custBack" class="ghost" type="button"></button>
+        <h3 id="custName" class="h2"></h3>
+        <p id="custBal" class="bal"></p>
+        <ul id="custHist" class="list"></ul>
+      </div>
+    </section>
+
+    <section id="viewReorder" class="view" hidden>
+      <h2 id="reTitle" class="h2"></h2>
+      <ul id="reList" class="list big"></ul>
+      <p id="reEmpty" class="empty" hidden></p>
+    </section>
+
+    <footer class="foot"><button id="resetDemo" class="link" type="button"></button></footer>
+  </main>
+
+  <nav class="tabs" aria-label="Sections">
+    <button data-view="viewHome" class="on" type="button"></button>
+    <button data-view="viewCustomers" type="button"></button>
+    <button data-view="viewReorder" type="button"></button>
+  </nav>
+
+  <script src="parser.js"></script>
+  <script src="ledger.js"></script>
+  <script src="i18n.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

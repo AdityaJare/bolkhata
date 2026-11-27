@@ -1,0 +1,10 @@
+{
+  "name": "bol-khata",
+  "version": "1.0.0",
+  "description": "Voice-first shop ledger for India's small shopkeepers. Speak in Hindi, Marathi or Hinglish; no typing, no API keys.",
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test tests/parser.test.js tests/ledger.test.js tests/i18n.test.js"
+  }
+}
