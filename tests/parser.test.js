@@ -275,6 +275,8 @@ test('regressions from real-speech probing', () => {
   check('अनिताका कितना बाकी है', { intent: 'balance', customerId: 'c5' });
   check('कोणाची उधारी आहे का आणि किती आहे?', { intent: 'dues' });
   check('किसका उधार है', { intent: 'dues' });
+  check('who owes me money', { intent: 'dues' });
+  check('who owns me money', { intent: 'dues' });
 
   // follow-up amount accepts single-digit number words without "rupaye"
   const askAmt = P.parse('maal becha', ctx);

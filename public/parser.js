@@ -70,7 +70,7 @@
     ka: 'ka ke ki का के की ची चे चा',
     se: 'se से kadun कडून',
     pe: 'par pe पर पे mein me में madhe मध्ये',
-    rupaye: 'rupaye rupaiye rupay rupaya rupees rupee rs rupayanche paisa paise पैसा पैसे रुपये रुपए रुपया रु',
+    rupaye: 'rupaye rupaiye rupay rupaya rupees rupee rs rupayanche paisa paise money पैसा पैसे रुपये रुपए रुपया रु',
     // verbs
     liya: 'liya liye li lia लिया लिए लिये ली ले ghetla ghetle ghetli घेतला घेतले घेतली',
     diya: 'diya diye de dile dila dili दिया दिए दिये दी दे दिले दिला दिली',
@@ -86,9 +86,9 @@
     udhar: 'udhar udhari uthar उधार उधारी उधारीवर',
     likho: 'likho likh likha likhna note add lihi लिखो लिख लिखा लिहा लिही जोड़ो जोड़',
     // questions / reports
-    baaki: 'baki baqi shillak balance बाकी बाकि शिल्लक बैलेंस',
+    baaki: 'baki baqi shillak balance due dues owe owes owns बाकी बाकि शिल्लक बैलेंस',
     kitna: 'kitna kitne kitni kiti kinta kitana कितना कितने कितनी किती',
-    kiska: 'kiska kiske kiski kisko kinka kuna kunache kunacha kunachi kunala kon kaun konacha konachi konache konala कौन कोण किसका किसके किसकी किसको किनका कुणा कुणाचे कुणाचा कुणाची कुणाला कोणा कोणाचा कोणाची कोणाचे कोणाला',
+    kiska: 'kiska kiske kiski kisko kinka kuna kunache kunacha kunachi kunala kon kaun konacha konachi konache konala who whose कौन कोण किसका किसके किसकी किसको किनका कुणा कुणाचे कुणाचा कुणाची कुणाला कोणा कोणाचा कोणाची कोणाचे कोणाला',
     sab: 'sab sabka sabke sabki sabhi sarv सब सबका सबके सबकी सभी सर्व',
     hisaab: 'hisab hishob hisheb हिसाब हिशेब हिशोब',
     summary: 'summary total ekun सारांश टोटल एकूण',

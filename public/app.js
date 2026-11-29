@@ -37,9 +37,11 @@
       synth.cancel();
       const u = new SpeechSynthesisUtterance(text);
       u.lang = I.S[lang].speechLang;
-      const v = synth.getVoices().find((x) => x.lang === u.lang) ||
-        synth.getVoices().find((x) => x.lang.slice(0, 2) === u.lang.slice(0, 2));
-      if (v) u.voice = v;
+      const voices = synth.getVoices();
+      const v = voices.find((x) => x.lang === u.lang) ||
+        voices.find((x) => x.lang.slice(0, 2) === u.lang.slice(0, 2)) ||
+        (lang === 'mr' ? (voices.find((x) => x.lang === 'hi-IN') || voices.find((x) => x.lang.slice(0, 2) === 'hi')) : null);
+      if (v) { u.voice = v; u.lang = v.lang; }
       u.rate = 0.95;
       let done = false;
       const fin = () => { if (!done) { done = true; if (then && seq === speakSeq) then(); } };
@@ -315,7 +317,10 @@
     $('mic').disabled = true;
     showNotice(T('voiceMissing'));
   }
-  if (synth && synth.onvoiceschanged !== undefined) synth.onvoiceschanged = () => { };
+  if (synth) {
+    synth.getVoices();
+    if (synth.onvoiceschanged !== undefined) synth.onvoiceschanged = () => synth.getVoices();
+  }
 
   $('lang').value = lang;
   renderAll();
