@@ -79,7 +79,7 @@ public/
   ledger.js    ledger logic, follow-up questions, undo, storage
   parser.js    Hindi/Marathi/Hinglish command parser
   i18n.js      all texts in Hindi, Marathi, English
-tests/         unit tests (38) for parser, ledger, messages
+tests/         unit tests (39) for parser, ledger, messages
 Dockerfile · docker-compose.yml · nginx.conf
 ```
 
